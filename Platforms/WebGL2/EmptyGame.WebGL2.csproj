@@ -10,6 +10,9 @@
     <MonoGamePlatform>WebGL2</MonoGamePlatform>
     <DefineConstants>$(DefineConstants);BROWSER</DefineConstants>
   </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)' == 'Release'">
+      <RunAOTCompilation>true</RunAOTCompilation>
+  </PropertyGroup>    
   <ItemGroup>
     <Compile Include="..\..\Source\**\*.cs" />
   </ItemGroup>
